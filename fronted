@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tuition Terminal</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-gray-50">
+
+
+      <!-- Login Button (Desktop) -->
+      <nav class="sticky top-0 z-50 bg-white shadow-sm">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Logo -->
+      <div class="flex items-center space-x-2">
+        <span class="text-2xl font-bold text-green-600">Tuition Terminal</span>
+        <span class="text-xs text-gray-500">Be Better | Learn Better</span>
+      </div>
+
+      <!-- Desktop Menu -->
+      <div class="hidden md:flex space-x-6 text-gray-700 font-medium">
+        <a href="#" class="hover:text-green-600">Job Board</a>
+        <a href="#" class="hover:text-green-600">Categories</a>
+        <a href="#" class="hover:text-green-600">Tutor Hub</a>
+        <a href="#" class="hover:text-green-600">English</a>
+      </div>
+
+      <!-- Login Button (Desktop) -->
+      <div class="hidden md:block">
+        <button class="border border-green-600 text-green-600 px-4 py-2 rounded-full hover:bg-green-600 hover:text-white transition">
+          Login
+        </button>
+      </div>
+
+      <!-- Hamburger Icon (Mobile) -->
+      <button id="menuBtn" class="md:hidden text-gray-700">
+        <i data-lucide="menu" class="w-7 h-7"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden md:hidden flex-col space-y-4 px-6 py-4 bg-white border-t">
+      <a href="#" class="block text-gray-700 hover:text-green-600">Job Board</a>
+      <a href="#" class="block text-gray-700 hover:text-green-600">Categories</a>
+      <a href="#" class="block text-gray-700 hover:text-green-600">Tutor Hub</a>
+      <a href="#" class="block text-gray-700 hover:text-green-600">English</a>
+      <button class="w-full border border-green-600 text-green-600 px-4 py-2 rounded-full hover:bg-green-600 hover:text-white transition">
+        Login
+      </button>
+    </div>
+  </nav>
+        
+  <!-- Hero Section -->
+  <section class="flex flex-col md:flex-row items-center justify-between px-8 md:px-20 py-16">
+    <div class="max-w-lg space-y-6">
+      <h1 class="text-4xl md:text-5xl font-bold text-gray-900">
+        Country's <span class="text-green-600">#1</span> Tutor Matching & Learning Platform.
+      </h1>
+      <p class="text-gray-600 text-lg">
+        Hire a conversant tutor to make your children's learning fun, comprehensive & easier.
+      </p>
+      <div class="flex items-center bg-white shadow-md rounded-lg overflow-hidden max-w-md">
+        <input
+          id="searchInput"
+          type="text"
+          placeholder="get your home master"
+          class="flex-1 px-4 py-3 outline-none"
+        />
+        <button id="searchBtn" class="bg-green-600 text-white px-6 py-3 flex items-center gap-2 hover:bg-green-700 transition">
+          <i data-lucide="search" class="w-5 h-5"></i> Find Tutor
+        </button>
+      </div>
+    </div>
+
+    <!-- Illustration -->
+    <div class="mt-12 md:mt-0">
+      <img
+        src="https://undraw.co/api/illustrations/education.svg"
+        alt="Tutor illustration"
+        class="w-[400px] max-w-full"
+      />
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="grid grid-cols-2 md:grid-cols-4 gap-6 px-8 md:px-20 py-12">
+    <div class="bg-white shadow-md rounded-xl p-6 text-center">
+      <div class="stat text-green-600 text-2xl font-bold" data-target="228924">0</div>
+      <p class="text-gray-600">Registered Tutors</p>
+    </div>
+    <div class="bg-white shadow-md rounded-xl p-6 text-center">
+      <div class="stat text-green-600 text-2xl font-bold" data-target="461850">0</div>
+      <p class="text-gray-600">Total Applications</p>
+    </div>
+    <div class="bg-white shadow-md rounded-xl p-6 text-center">
+      <div class="stat text-green-600 text-2xl font-bold" data-target="2247">0</div>
+      <p class="text-gray-600">Live Tuition Jobs</p>
+    </div>
+    <div class="bg-white shadow-md rounded-xl p-6 text-center">
+      <div class="stat text-green-600 text-2xl font-bold" data-target="343664">0</div>
+      <p class="text-gray-600">Total Stakeholders</p>
+    </div>
+  </section>
+
+
+
+
+  <!-- Tutor Signup Banner -->
+<section class="max-w-6xl mx-auto my-10 px-6">
+  <div class="bg-white shadow-md rounded-lg border border-gray-200 flex flex-col md:flex-row items-center justify-between p-6 md:p-10">
+    <div class="flex-1 text-center md:text-left">
+      <h2 class="text-lg font-medium text-gray-700">Want to Become</h2>
+      <h1 class="text-3xl font-bold text-gray-900">TUTOR</h1>
+    </div>
+    <div class="hidden md:block border-l h-16 mx-6"></div>
+    <div class="flex-1 text-center md:text-left">
+      <p class="text-gray-700">Be a master <br /> to grow faster</p>
+    </div>
+    <div class="hidden md:block border-l h-16 mx-6"></div>
+    <div class="flex justify-center md:justify-end flex-1 mt-4 md:mt-0">
+      <button class="bg-green-500 hover:bg-green-600 text-white font-medium px-6 py-2 rounded-lg shadow">
+        Sign Up
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- Service Categories -->
+<section class="max-w-6xl mx-auto px-6 my-12">
+  <!-- Section Heading -->
+  <div class="flex items-center justify-between mb-6">
+    <h2 class="text-2xl font-bold text-gray-900">
+      Service <span class="text-green-600">Categories</span>
+    </h2>
+    <button class="flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg shadow text-sm font-medium">
+      See All <i data-lucide="chevron-right" class="w-4 h-4"></i>
+    </button>
+  </div>
+
+  <!-- Categories Grid -->
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+    <!-- Card 1 -->
+    <div class="bg-white border border-gray-200 shadow-sm rounded-lg p-6 text-center hover:shadow-md transition">
+      <img src="https://undraw.co/api/illustrations/playtime.svg" alt="Play" class="h-28 mx-auto mb-4">
+      <h3 class="text-lg font-medium text-gray-800">Play</h3>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-white border border-gray-200 shadow-sm rounded-lg p-6 text-center hover:shadow-md transition">
+      <img src="https://undraw.co/api/illustrations/design.svg" alt="Web Design" class="h-28 mx-auto mb-4">
+      <h3 class="text-lg font-medium text-gray-800">Web Design</h3>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="bg-white border border-gray-200 shadow-sm rounded-lg p-6 text-center hover:shadow-md transition">
+      <img src="https://undraw.co/api/illustrations/photoshop.svg" alt="Adobe Photoshop" class="h-28 mx-auto mb-4">
+      <h3 class="text-lg font-medium text-gray-800">Adobe Photoshop</h3>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="bg-white border border-gray-200 shadow-sm rounded-lg p-6 text-center hover:shadow-md transition">
+      <img src="https://undraw.co/api/illustrations/teamwork.svg" alt="MBA Admission Help" class="h-28 mx-auto mb-4">
+      <h3 class="text-lg font-medium text-gray-800">MBA Admission Help</h3>
+    </div>
+  </div>
+</section>
+
+
+
+
+     
+
+<!-- Process Flow Section -->
+<section class="bg-gray-50 py-16">
+  <div class="max-w-6xl mx-auto px-6 text-center relative">
+    <!-- Section Title -->
+    <h2 class="text-3xl font-bold text-gray-900 mb-16">
+      The ways <span class="text-green-600">Parents/Students</span> can connect with us.
+    </h2>
+
+    <!-- Arrows SVG (desktop only) -->
+    <svg class="hidden md:block absolute left-0 top-36 w-full h-40 pointer-events-none" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M 120 60 C 250 -40, 350 140, 470 60" stroke="#86EFAC" stroke-width="2" stroke-dasharray="6 6" marker-end="url(#arrowhead)" />
+      <path d="M 470 60 C 600 -40, 700 140, 820 60" stroke="#86EFAC" stroke-width="2" stroke-dasharray="6 6" marker-end="url(#arrowhead)" />
+      <path d="M 820 60 C 950 -40, 1050 140, 1170 60" stroke="#86EFAC" stroke-width="2" stroke-dasharray="6 6" marker-end="url(#arrowhead)" />
+      <defs>
+        <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+          <polygon points="0 0, 10 3.5, 0 7" fill="#86EFAC"/>
+        </marker>
+      </defs>
+    </svg>
+
+    <!-- Steps Container -->
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-12 relative z-10">
+      <!-- Step 1 -->
+      <div class="flex flex-col items-center text-center">
+        <div class="w-16 h-16 flex items-center justify-center rounded-full bg-green-500 text-white shadow-lg mb-4">
+          <i data-lucide="user-plus" class="w-8 h-8"></i>
+        </div>
+        <h3 class="font-semibold text-lg text-gray-900">Create Profile</h3>
+        <p class="text-gray-600 text-sm mt-2">Create a profile to get more learning benefits from website.</p>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="flex flex-col items-center text-center">
+        <div class="w-16 h-16 flex items-center justify-center rounded-full bg-green-500 text-white shadow-lg mb-4">
+          <i data-lucide="file-text" class="w-8 h-8"></i>
+        </div>
+        <h3 class="font-semibold text-lg text-gray-900">Submit Requirements</h3>
+        <p class="text-gray-600 text-sm mt-2">Fill up expected tutor requirements &amp; submit the request.</p>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="flex flex-col items-center text-center">
+        <div class="w-16 h-16 flex items-center justify-center rounded-full bg-green-500 text-white shadow-lg mb-4">
+          <i data-lucide="file-check" class="w-8 h-8"></i>
+        </div>
+        <h3 class="font-semibold text-lg text-gray-900">Get Tutors' CV</h3>
+        <p class="text-gray-600 text-sm mt-2">On requirements, we will provide some expert tutors' CVs.</p>
+      </div>
+
+      <!-- Step 4 -->
+      <div class="flex flex-col items-center text-center">
+        <div class="w-16 h-16 flex items-center justify-center rounded-full bg-green-500 text-white shadow-lg mb-4">
+          <i data-lucide="check-circle" class="w-8 h-8"></i>
+        </div>
+        <h3 class="font-semibold text-lg text-gray-900">Select Your Tutor</h3>
+        <p class="text-gray-600 text-sm mt-2">Evaluate tutors &amp; start learning with your favorite one.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Tutoring Method Section -->
+<section class="bg-white py-20">
+  <div class="max-w-6xl mx-auto px-6 text-center relative">
+    <!-- Section Title -->
+    <h2 class="text-3xl font-bold text-gray-900 mb-16">
+      Tutoring <span class="text-green-600">Method</span>
+    </h2>
+
+    <!-- Grid Layout -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
+      
+      <!-- Left Side -->
+      <div class="flex flex-col items-center md:items-end space-y-16">
+        <!-- Home Tutoring -->
+        <div class="text-center md:text-right">
+          <div class="flex items-center justify-center md:justify-end mb-3">
+            <div class="w-10 h-10 flex items-center justify-center rounded-full bg-green-100 text-green-600">
+              <i data-lucide="home" class="w-6 h-6"></i>
+            </div>
+          </div>
+          <h3 class="text-lg font-semibold text-gray-900">Home Tutoring</h3>
+          <p class="text-gray-600 text-sm">Personalized learning at home</p>
+        </div>
+
+        <!-- Crash Program -->
+        <div class="text-center md:text-right">
+          <div class="flex items-center justify-center md:justify-end mb-3">
+            <div class="w-10 h-10 flex items-center justify-center rounded-full bg-green-100 text-green-600">
+              <i data-lucide="book-open" class="w-6 h-6"></i>
+            </div>
+          </div>
+          <h3 class="text-lg font-semibold text-gray-900">Crash Program</h3>
+          <p class="text-gray-600 text-sm">Fast-track your exam prep</p>
+        </div>
+      </div>
+
+      <!-- Center Circle Image -->
+      <div class="relative flex justify-center items-center">
+        <div class="relative w-72 h-72 rounded-full overflow-hidden border-8 border-green-100">
+          <img src="https://via.placeholder.com/300" alt="Tutoring" class="w-full h-full object-cover">
+          <div class="absolute inset-0 border-4 border-dashed border-green-200 rounded-full"></div>
+        </div>
+      </div>
+
+      <!-- Right Side -->
+      <div class="flex flex-col items-center md:items-start space-y-16">
+        <!-- Online Tutoring -->
+        <div class="text-center md:text-left">
+          <div class="flex items-center justify-center md:justify-start mb-3">
+            <div class="w-10 h-10 flex items-center justify-center rounded-full bg-green-100 text-green-600">
+              <i data-lucide="laptop" class="w-6 h-6"></i>
+            </div>
+          </div>
+          <h3 class="text-lg font-semibold text-gray-900">Online Tutoring</h3>
+          <p class="text-gray-600 text-sm">Flexible learning from anywhere</p>
+        </div>
+
+        <!-- Batch Tutoring -->
+        <div class="text-center md:text-left">
+          <div class="flex items-center justify-center md:justify-start mb-3">
+            <div class="w-10 h-10 flex items-center justify-center rounded-full bg-green-100 text-green-600">
+              <i data-lucide="users" class="w-6 h-6"></i>
+            </div>
+          </div>
+          <h3 class="text-lg font-semibold text-gray-900">Batch Tutoring</h3>
+          <p class="text-gray-600 text-sm">Group learning, better results</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Ways Tutors Can Connect Section -->
+<section class="bg-gray-50 py-20">
+  <div class="max-w-6xl mx-auto px-6">
+    <!-- Title -->
+    <h2 class="text-3xl font-bold text-gray-900 mb-16 text-center">
+      The ways <span class="text-green-600">Tutors</span> can connect with us.
+    </h2>
+
+    <!-- Steps Wrapper -->
+    <div class="relative">
+      <!-- Step 1 -->
+      <div class="flex items-center space-x-6 bg-white rounded-xl shadow-md p-6 mb-12 transform transition hover:scale-105 hover:shadow-xl w-full md:w-2/3">
+        <div class="w-14 h-14 flex items-center justify-center rounded-full bg-green-500 text-white shadow-lg">
+          <i data-lucide="user-plus" class="w-6 h-6"></i>
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold text-gray-900">Create Profile</h3>
+          <p class="text-gray-600 text-sm">Create your profile in minutes with sign up information.</p>
+        </div>
+      </div>
+
+      <!-- Connector -->
+      <div class="absolute left-12 top-24 w-0.5 h-16 border-l-2 border-green-500 border-dashed animate-draw"></div>
+
+      <!-- Step 2 -->
+      <div class="flex items-center space-x-6 bg-white rounded-xl shadow-md p-6 mb-12 ml-12 md:ml-32 transform transition hover:scale-105 hover:shadow-xl w-full md:w-2/3">
+        <div class="w-14 h-14 flex items-center justify-center rounded-full bg-green-500 text-white shadow-lg">
+          <i data-lucide="id-card" class="w-6 h-6"></i>
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold text-gray-900">Complete Your Profile</h3>
+          <p class="text-gray-600 text-sm">Make your profile at least 80% to get fast responses.</p>
+        </div>
+      </div>
+
+      <!-- Connector -->
+      <div class="absolute left-24 md:left-44 top-56 w-0.5 h-16 border-l-2 border-green-500 border-dashed animate-draw"></div>
+
+      <!-- Step 3 -->
+      <div class="flex items-center space-x-6 bg-white rounded-xl shadow-md p-6 ml-24 md:ml-64 transform transition hover:scale-105 hover:shadow-xl w-full md:w-2/3">
+        <div class="w-14 h-14 flex items-center justify-center rounded-full bg-green-500 text-white shadow-lg">
+          <i data-lucide="file-edit" class="w-6 h-6"></i>
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold text-gray-900">Apply For Tuition Job</h3>
+          <p class="text-gray-600 text-sm">Visit “Job Board” daily & apply for desired tuition jobs.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- WHY CHOOSE US Section -->
+<section class="bg-white py-20">
+  <div class="max-w-7xl mx-auto px-6 lg:px-12">
+    <!-- Section Heading -->
+    <div class="text-center mb-16">
+      <p class="text-green-600 font-semibold tracking-wider">--WHY CHOOSE US</p>
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-900">
+        We intend to expand <span class="text-green-600">Excellent</span> education.
+      </h2>
+    </div>
+
+    <!-- Content Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 items-center">
+      <!-- Feature Cards -->
+      <div class="space-y-8 md:col-span-2 grid grid-cols-2 gap-6">
+        <!-- Card 1 -->
+        <div class="group bg-white shadow-md rounded-2xl p-6 flex flex-col items-center text-center 
+                    transform transition duration-500 hover:scale-105 hover:shadow-2xl animate-fadeUp">
+          <div class="w-14 h-14 flex items-center justify-center rounded-full bg-green-500 text-white shadow-lg mb-4">
+            <i data-lucide="phone-call" class="w-6 h-6"></i>
+          </div>
+          <p class="text-gray-800 font-medium">24/7 Live Support</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="group bg-white shadow-md rounded-2xl p-6 flex flex-col items-center text-center 
+                    transform transition duration-500 hover:scale-105 hover:shadow-2xl animate-fadeUp delay-200">
+          <div class="w-14 h-14 flex items-center justify-center rounded-full bg-green-500 text-white shadow-lg mb-4">
+            <i data-lucide="zap" class="w-6 h-6"></i>
+          </div>
+          <p class="text-gray-800 font-medium">Fast Responsive</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="group bg-white shadow-md rounded-2xl p-6 flex flex-col items-center text-center 
+                    transform transition duration-500 hover:scale-105 hover:shadow-2xl animate-fadeUp delay-400">
+          <div class="w-14 h-14 flex items-center justify-center rounded-full bg-green-500 text-white shadow-lg mb-4">
+            <i data-lucide="shield-check" class="w-6 h-6"></i>
+          </div>
+          <p class="text-gray-800 font-medium">Safe Community</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="group bg-white shadow-md rounded-2xl p-6 flex flex-col items-center text-center 
+                    transform transition duration-500 hover:scale-105 hover:shadow-2xl animate-fadeUp delay-600">
+          <div class="w-14 h-14 flex items-center justify-center rounded-full bg-green-500 text-white shadow-lg mb-4">
+            <i data-lucide="thumbs-up" class="w-6 h-6"></i>
+          </div>
+          <p class="text-gray-800 font-medium">Better Than Others</p>
+        </div>
+      </div>
+
+      <!-- Image Section -->
+      <div class="flex justify-center md:justify-end">
+        <div class="rounded-2xl overflow-hidden shadow-xl transform transition hover:scale-105 hover:shadow-2xl animate-fadeUp delay-800">
+          <img src="your-image.jpg" alt="Support Team" class="w-full h-auto rounded-2xl" />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Stakeholders' Statements Section -->
+<section class="bg-white py-20">
+  <div class="max-w-7xl mx-auto px-6 lg:px-12">
+    <!-- Section Heading -->
+    <div class="text-center mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-900">
+        Stakeholders' <span class="text-green-600">Statements</span> About Us
+      </h2>
+    </div>
+
+    <!-- Testimonial Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+      
+      <!-- Card 1 -->
+      <div class="relative bg-white shadow-md rounded-2xl p-8 text-center 
+                  transform transition duration-500 hover:scale-105 hover:shadow-2xl 
+                  animate-fadeUp">
+        <!-- Quote Icon -->
+        <div class="absolute top-6 left-6 text-green-500 opacity-20 text-6xl">“</div>
+        
+        <!-- Profile -->
+        <div class="flex flex-col items-center mb-6">
+          <img src="your-image1.jpg" alt="Meherin Ahmed" 
+               class="w-20 h-20 rounded-full border-4 border-green-500 mb-4 object-cover">
+          <h3 class="text-green-600 font-bold text-lg">Meherin Ahmed</h3>
+          <p class="text-gray-600 text-sm">Housewife<br>Parent</p>
+        </div>
+        
+        <!-- Text -->
+        <p class="text-gray-700 leading-relaxed text-base">
+          Tuition Terminal এর প্ল্যাটফর্ম ব্যবহার করে আমি খুব ভালো একজন টিউটর খুঁজে পেয়েছি। 
+          তাদের রেসপন্স খুব দ্রুত এবং অনেক ভালো। তাদের কাজের প্রক্রিয়া নিয়ে আমি অনেক খুশি। 
+          দোয়া করি যেন তারা আরও ভালো কিছু করতে পারে।
+        </p>
+      </div>
+      
+      <!-- Card 2 -->
+      <div class="relative bg-white shadow-md rounded-2xl p-8 text-center 
+                  transform transition duration-500 hover:scale-105 hover:shadow-2xl 
+                  animate-fadeUp delay-300">
+        <!-- Quote Icon -->
+        <div class="absolute top-6 left-6 text-green-500 opacity-20 text-6xl">“</div>
+        
+        <!-- Profile -->
+        <div class="flex flex-col items-center mb-6">
+          <img src="your-image2.jpg" alt="Sabrina Akter" 
+               class="w-20 h-20 rounded-full border-4 border-green-500 mb-4 object-cover">
+          <h3 class="text-green-600 font-bold text-lg">Sabrina Akter</h3>
+          <p class="text-gray-600 text-sm">Translator<br>Parent</p>
+        </div>
+        
+        <!-- Text -->
+        <p class="text-gray-700 leading-relaxed text-base">
+          Tuition Terminal এর সম্পর্কে অল্প কথায় বলা যায় না। 
+          বিদেশে বসে সেরা মানের টিউটর খুঁজে পেয়ে তাদের সম্পর্কে জানি। 
+          তাদের টিউটররা খুব ভালো। সন্তানদের ভবিষ্যৎ গড়ার কাজের জন্য 
+          খুঁজে নেওয়া এখন নিরাপদ। Tuition Terminal এর উন্নতি কামনা করি।
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- Featured Section -->
+<section class="bg-[#f5f8ff] py-16">
+  <div class="max-w-7xl mx-auto px-6 lg:px-12">
+    
+    <!-- Heading -->
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-900">
+      We were <span class="text-purple-600">featured</span> on:
+    </h2>
+
+    <!-- Logo Grid -->
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8 justify-items-center">
+      
+      <!-- Card 1 -->
+      <div class="bg-white p-6 rounded-xl shadow-sm flex items-center justify-center 
+                  w-44 h-28 transform transition duration-500 hover:scale-110 hover:shadow-lg 
+                  animate-fadeUp">
+        <img src="prothom-alo.png" alt="Prothom Alo" class="max-h-12 object-contain">
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white p-6 rounded-xl shadow-sm flex items-center justify-center 
+                  w-44 h-28 transform transition duration-500 hover:scale-110 hover:shadow-lg 
+                  animate-fadeUp delay-200">
+        <img src="dailystar.png" alt="The Daily Star" class="max-h-12 object-contain">
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white p-6 rounded-xl shadow-sm flex items-center justify-center 
+                  w-44 h-28 transform transition duration-500 hover:scale-110 hover:shadow-lg 
+                  animate-fadeUp delay-400">
+        <img src="samakal.png" alt="Samakal" class="max-h-12 object-contain">
+      </div>
+
+      <!-- Card 4 -->
+      <div class="bg-white p-6 rounded-xl shadow-sm flex items-center justify-center 
+                  w-44 h-28 transform transition duration-500 hover:scale-110 hover:shadow-lg 
+                  animate-fadeUp delay-600">
+        <img src="champs21.png" alt="Champs21" class="max-h-12 object-contain">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Scroll to Top Button -->
+<button id="scrollTopBtn" 
+  class="fixed bottom-6 right-6 bg-purple-600 text-white p-3 rounded-full shadow-lg hover:bg-purple-700 hover:scale-110 transition hidden">
+  <i class="fas fa-arrow-up"></i>
+</button>
+
+<script>
+  // Show button on scroll
+  const scrollTopBtn = document.getElementById("scrollTopBtn");
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 300) {
+      scrollTopBtn.classList.remove("hidden");
+    } else {
+      scrollTopBtn.classList.add("hidden");
+    }
+  });
+
+  // Smooth scroll to top
+  scrollTopBtn.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+</script>
+
+
+
+<!-- Animations -->
+<style>
+@keyframes fadeUp {
+  0% { opacity: 0; transform: translateY(40px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeUp {
+  animation: fadeUp 1s ease forwards;
+}
+.animate-fadeUp.delay-200 { animation-delay: 0.2s; }
+.animate-fadeUp.delay-400 { animation-delay: 0.4s; }
+.animate-fadeUp.delay-600 { animation-delay: 0.6s; }
+</style>
+
+
+<!-- Animations -->
+<style>
+@keyframes fadeUp {
+  0% { opacity: 0; transform: translateY(40px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeUp {
+  animation: fadeUp 1s ease forwards;
+}
+.animate-fadeUp.delay-300 { animation-delay: 0.3s; }
+</style>
+
+
+<!-- Animations -->
+<style>
+@keyframes fadeUp {
+  0% { opacity: 0; transform: translateY(30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeUp {
+  animation: fadeUp 1s ease forwards;
+}
+.animate-fadeUp.delay-200 { animation-delay: 0.2s; }
+.animate-fadeUp.delay-400 { animation-delay: 0.4s; }
+.animate-fadeUp.delay-600 { animation-delay: 0.6s; }
+.animate-fadeUp.delay-800 { animation-delay: 0.8s; }
+</style>
+
+<script>
+  lucide.createIcons();
+</script>
+
+<!-- Custom Animation -->
+<style>
+@keyframes dash {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+.animate-draw {
+  background-image: linear-gradient(to bottom, transparent 50%, transparent 50%);
+  border-image: repeating-linear-gradient(to bottom, #22c55e 0 10px, transparent 10px 20px) 1;
+  animation: blink 1.5s linear infinite;
+}
+@keyframes blink {
+  0% { border-color: #22c55e; opacity: 0.2; }
+  50% { border-color: #22c55e; opacity: 1; }
+  100% { border-color: #22c55e; opacity: 0.2; }
+}
+</style>
+
+<script>
+  lucide.createIcons();
+</script>
+
+
+
+<script>
+  lucide.createIcons();
+</script>
+
+
+<script>
+  lucide.createIcons();
+</script>
+
+
+<script>
+  lucide.createIcons();
+</script>
+
+
+<script>
+  lucide.createIcons();
+</script>
+
+  <!-- JS -->
+  <script>
+    lucide.createIcons();
+
+    // Search button action
+    document.getElementById("searchBtn").addEventListener("click", function() {
+      const query = document.getElementById("searchInput").value;
+      alert("Searching for: " + query);
+    });
+
+    // Mobile menu toggle
+    const menuBtn = document.getElementById("menuBtn");
+    const mobileMenu = document.getElementById("mobileMenu");
+    menuBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+    });
+
+    // Count-up animation
+    const counters = document.querySelectorAll(".stat");
+    let started = false;
+
+    function animateCounter(counter) {
+      const target = +counter.getAttribute("data-target");
+      const duration = 2000; // 2s
+      const increment = target / (duration / 16); // assuming ~60fps
+      let current = 0;
+
+      function update() {
+        current += increment;
+        if (current < target) {
+          counter.textContent = Math.floor(current).toLocaleString();
+          requestAnimationFrame(update);
+        } else {
+          counter.textContent = target.toLocaleString();
+        }
+      }
+      update();
+    }
+
+    const observer = new IntersectionObserver((entries) => {
+      if (entries[0].isIntersecting && !started) {
+        counters.forEach(counter => animateCounter(counter));
+        started = true;
+      }
+    }, { threshold: 0.5 });
+
+    if (counters.length) {
+      observer.observe(counters[0].parentElement.parentElement);
+    }
+  </script>
+</body>
+</html> 
